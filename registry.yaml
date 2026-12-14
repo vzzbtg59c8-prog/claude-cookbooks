@@ -1037,3 +1037,13 @@
   categories:
   - Claude Managed Agents
   - Agent Patterns
+- title: 'Structured outputs: turning a fish and chips recipe into data'
+  description: Use messages.parse() with Pydantic models to extract a free-text recipe
+    into validated data, then scale servings, build a shopping list, and schedule a
+    cooking timeline in plain Python.
+  path: misc/structured_recipe_extraction.ipynb
+  authors:
+  - vzzbtg59c8-prog
+  date: '2026-12-14'
+  categories:
+  - Responses
